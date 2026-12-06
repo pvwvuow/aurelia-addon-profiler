@@ -9,6 +9,7 @@
 ## X-License: MIT
 ## X-Website: https://github.com/pvwvuow/aurelia-addon-profiler
 ## X-CF-Name: Addon Profiler & Manager: Aurelia
+## X-Curse-Project-ID: 1856636
 ## Category: Development Tools
 
 Kit.lua
