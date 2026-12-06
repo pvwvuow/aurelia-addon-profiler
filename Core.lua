@@ -129,13 +129,16 @@ function ns.Collect(withUsage)
   return list
 end
 
+-- Some clients give "" instead of nil as the load reason of a loadable addon.
 function ns.State(e)
+  local reason = e.reason
+  if reason == "" then reason = nil end
   if e.loaded and not e.enabled then return "off after reload", "fff2a659" end
   if e.loaded then return "loaded", "ff80d080" end
   if e.enabled and e.lod then return "loads on demand", "ffa0a0a0" end
-  if e.enabled and (e.reason == nil or e.reason == "DISABLED") then return "on after reload", "fff2a659" end
+  if e.enabled and (reason == nil or reason == "DISABLED") then return "on after reload", "fff2a659" end
   if not e.enabled then return "disabled", "ff808080" end
-  return REASONS[e.reason] or tostring(e.reason):lower(), "fff26659"
+  return REASONS[reason] or tostring(reason):lower(), "fff26659"
 end
 
 function ns.Sort(list, by)
