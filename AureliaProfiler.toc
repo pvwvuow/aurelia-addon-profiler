@@ -1,10 +1,10 @@
 ## Interface: 11509, 20506, 38002, 50504, 120105, 120107, 16001
 ## Title: Aurelia: Addon Profiler
 ## Notes: Memory and CPU per addon, addons that do the same job, and enable/disable profiles. /aprof
-## Version: 1.0.0
+## Version: 1.0.1
 ## Author: Aurelia
 ## SavedVariables: AureliaProfilerDB
-## IconTexture: Interface\Icons\INV_Misc_Gear_01
+## IconTexture: Interface\AddOns\AureliaProfiler\media\aurelia
 ## AddonCompartmentFunc: AureliaProfiler_OnAddonCompartmentClick
 ## X-License: MIT
 ## X-Website: https://github.com/pvwvuow/aurelia-addon-profiler
