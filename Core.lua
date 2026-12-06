@@ -88,6 +88,14 @@ local function Cpu(name, mode)
   return nil
 end
 
+-- the game raises an error when the memory of a secure Blizzard addon is asked for
+local function Mem(name)
+  if not MemUsage then return nil end
+  local ok, v = pcall(MemUsage, name)
+  if ok and type(v) == "number" and not K.Secret(v) then return v end
+  return nil
+end
+
 local function IsLib(name, title)
   local n = name:lower()
   return n:find("^lib") ~= nil or n:find("^!") ~= nil or n:find("^ace3") ~= nil
@@ -112,7 +120,7 @@ function ns.Collect(withUsage)
       e.enabled = Enabled(name)
       e.lod = API.lod and API.lod(name) and true or false
       e.lib = IsLib(name, e.plain)
-      e.mem = (e.loaded and MemUsage) and (MemUsage(name) or 0) or nil
+      e.mem = e.loaded and Mem(name) or nil
       e.cpu = e.loaded and Cpu(name, mode) or nil
       list[#list + 1] = e
     end
