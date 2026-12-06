@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.2
+
+- The Aurelia minimap button has its own gold ring and no longer raises an error while you drag it.
+- Tooltip handling of the shared kit is safe on clients that hide tooltip data from addons.
+
 ## 1.0.1
 
 - One round Aurelia button on the minimap (the A with the sun) for all your Aurelia addons. Hover it to see
