@@ -1,25 +1,49 @@
+<p align="center"><img src="docs/img/cover.jpg" alt="Addon Profiler & Manager: Aurelia" width="100%"></p>
+
 # Addon Profiler & Manager: Aurelia
 
-Which addon is eating your frames, and which two addons are doing the same job? One small window
-answers both, and lets you switch whole addon sets with one click. Part of the Aurelia family.
+<img src="docs/img/poster.jpg" alt="poster" width="280" align="right">
 
-## What it does
+**Is it my addons?** Find out in ten seconds.
 
-- **Addons**: memory and CPU of every addon, sorted by the heaviest, with a filter box.
-- **Overlaps**: loaded addons that do the same job (bags, action bars, nameplates, meters, UI
-  packs...). Turn one off right there.
-- **Profiles**: save which addons are on as "Raid", "Leveling", "Gathering"... and switch later.
-- **On/off**: tick or untick an addon, for this character or all characters, then Reload UI.
+Addon Profiler measures what every addon costs you, finds the ones that do the same job twice, and
+lets you switch whole sets of addons with one click.
 
-CPU: on Retail the game measures it by itself (average time per frame, recent). On Classic and
-WoW Forever it needs CPU profiling, which the window can turn on and off (it slows the game a
-little while on).
+## Features
+
+- **Memory and CPU per addon**, heaviest first, with a filter box
+- **Overlaps**: two bag addons, two damage meters, a UI pack plus a nameplate addon... every group of
+  loaded addons that do the same job, with a one-click turn-off
+- **Profiles**: save the addons you use as "Raid" or "Leveling" and switch with one click
+- **Turn addons on or off** for this character or all characters, then one Reload UI
+- Retail uses the game's own addon profiler; on Classic and WoW Forever CPU profiling can be switched
+  on for a quick check and off again
 
 ## Commands
 
-- `/aprof` open the window (also the minimap button and the Retail addon compartment)
-- `/aprof save <name>` save a profile, `/aprof load <name>` switch to it
-- `/aprof cpu` CPU profiling on/off (Classic clients)
-- `/aprof minimap` minimap button on/off
+| command | does |
+|---|---|
+| `/aprof` | opens the window |
+| `/aprof load <profile>` | switches to a saved profile |
 
-MIT licensed. Source: https://github.com/pvwvuow/aurelia-addon-profiler
+## Game versions
+
+Retail, Classic Era, the Anniversary and progression Classic realms, and WoW Forever, from one zip.
+
+## Install
+
+CurseForge app, or unzip into `World of Warcraft/<flavor>/Interface/AddOns/`.
+
+<br clear="right">
+
+---
+
+<img src="docs/img/aurelia-logo.png" alt="Aurelia" width="88" align="left">
+
+**Aurelia** is a small family of quiet, well-made addons: Mouse Cursor, Emote Wheel, Bag Notebook,
+Alt Tracker, Addon Profiler, Reset Timers, Recipe Tracker and Character Journal.
+One look, no libraries, no clutter.
+
+<br clear="left">
+
+MIT license.
